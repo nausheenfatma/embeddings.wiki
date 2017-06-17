@@ -1,11 +1,9 @@
-*****************************************************************************
-Daily logs for GSoC 2017
-*****************************************************************************
 
-Dropbox link for Experiments Excel sheet and screenshots: 
-https://www.dropbox.com/sh/4180ka27eydm5rk/AADU54wB3ofU2N3KBELm3bhYa?dl=0
-=============================================================================
-30th May to 15th June 2017:
+# Daily logs for GSoC 2017
+
+
+
+###  30th May to 15th June 2017:
 
 Ran opensource codes for 
 i) TransE
@@ -16,7 +14,7 @@ Pending Issues to fix:
 i) HolE input format for FB15K
 
 -----------------------------------------------------------------------------
-16th June 2017:
+### 16th June 2017:
 
 Done :
 i)  DistMult executed for WN18 and FB15K
@@ -25,3 +23,5 @@ To Do :
 SSP
 
 -----------------------------------------------------------------------------
+
+17th June 2017:
