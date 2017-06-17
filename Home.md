@@ -7,7 +7,7 @@ Current status of the experiments :
 -----------------------------------------------------------------------------
 ###  30th May to 15th June 2017:
 
-**Ran opensource codes for **
+**Ran opensource codes for**
 
 i) TransE
 ii) HolE
